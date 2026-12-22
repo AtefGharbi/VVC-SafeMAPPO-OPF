@@ -1,0 +1,11 @@
+comm_iid scen 30 day 303/303: VVR 0.0000 loss 0.462 taps 2 caps 1 curt 0.000  3832 ms/step (149 s)
+comm_iid scen 31 day 313/313: VVR 0.0000 loss 0.614 taps 0 caps 1 curt 0.000  1786 ms/step (73 s)
+comm_iid scen 32 day 323/323: VVR 0.0000 loss 0.822 taps 1 caps 1 curt 0.000  1719 ms/step (64 s)
+comm_iid scen 33 day 333/333: VVR 0.0000 loss 0.687 taps 0 caps 1 curt 0.000  1929 ms/step (77 s)
+comm_iid scen 34 day 343/343: VVR 0.0136 loss 1.884 taps 25 caps 2 curt 0.000  3754 ms/step (128 s)
+comm_iid scen 35 day 353/353: VVR 0.0159 loss 2.374 taps 34 caps 2 curt 0.000  3905 ms/step (156 s)
+comm_iid scen 36 day 363/363: VVR 0.0050 loss 1.775 taps 12 caps 0 curt 0.000  4008 ms/step (140 s)
+comm_iid scen 37 day  53/ -1: VVR 0.0294 loss 0.874 taps 7 caps 1 curt 0.000  1763 ms/step (74 s)
+comm_iid scen 38 day 183/ -2: VVR 0.0016 loss 0.537 taps 7 caps 1 curt 0.000  3522 ms/step (141 s)
+comm_iid scen 39 day 303/ -3: VVR 0.0086 loss 0.361 taps 1 caps 1 curt 0.000  5010 ms/step (195 s)
+DONE ieee34_opf_comm_iid_30_40 fallbacks 0

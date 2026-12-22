@@ -1,0 +1,12 @@
+python3 run_opf.py perfect runs/v16 0 10
+python3 run_opf.py matched runs/v16 0 10
+python3 run_opf.py model_error runs/v16 0 10
+python3 run_opf.py perfect runs/v16 10 20
+python3 run_opf.py matched runs/v16 10 20
+python3 run_opf.py model_error runs/v16 10 20
+python3 run_opf.py perfect runs/v16 20 30
+python3 run_opf.py matched runs/v16 20 30
+python3 run_opf.py model_error runs/v16 20 30
+python3 run_opf.py perfect runs/v16 30 40
+python3 run_opf.py matched runs/v16 30 40
+python3 run_opf.py model_error runs/v16 30 40

@@ -1,0 +1,47 @@
+{
+ "Light load (30%)": {
+  "maxdiff": 2.421047884393346e-08,
+  "it_df": 3,
+  "it_nr": 3
+ },
+ "Nominal load (100%)": {
+  "maxdiff": 9.309629329656843e-07,
+  "it_df": 3,
+  "it_nr": 3
+ },
+ "Heavy load (150%)": {
+  "maxdiff": 3.2297578258511095e-06,
+  "it_df": 4,
+  "it_nr": 4
+ },
+ "High PV (100% load, full PV)": {
+  "maxdiff": 3.781444540829071e-07,
+  "it_df": 3,
+  "it_nr": 3
+ },
+ "Capacitors switched on": {
+  "maxdiff": 8.396020590994979e-07,
+  "it_df": 3,
+  "it_nr": 3
+ },
+ "BESS discharging": {
+  "maxdiff": 7.005510797020165e-07,
+  "it_df": 3,
+  "it_nr": 3
+ },
+ "BESS charging": {
+  "maxdiff": 1.3868599231248169e-06,
+  "it_df": 3,
+  "it_nr": 3
+ },
+ "Regulator tap +8": {
+  "maxdiff": 0.00021935277492612926,
+  "it_df": 3,
+  "it_nr": 4
+ },
+ "Regulator tap +8 (receiving-end NR model)": {
+  "maxdiff": 9.105697054145878e-07,
+  "it_df": 3,
+  "it_nr": 4
+ }
+}

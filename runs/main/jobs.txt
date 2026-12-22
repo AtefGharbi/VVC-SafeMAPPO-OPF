@@ -1,0 +1,56 @@
+python3 run_baselines.py ieee34 test ../runs/main
+python3 run_train.py --variant full --seed 0 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 0 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 1 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 1 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 2 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 2 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 3 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 3 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 4 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 4 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 5 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 5 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 6 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 6 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 7 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 7 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 8 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 8 --iters 1000 --out ../runs/main
+python3 run_train.py --variant full --seed 9 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant mappo --seed 9 --iters 1000 --out ../runs/main
+python3 run_train.py --variant ppo --seed 0 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant ppo --seed 1 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant ppo --seed 2 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant ppo --seed 3 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant ppo --seed 4 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj_lag --seed 0 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj_lag --seed 1 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj_lag --seed 2 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj_lag --seed 3 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj_lag --seed 4 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj --seed 0 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj --seed 1 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj --seed 2 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj --seed 3 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant proj --seed 4 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant lag --seed 0 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant lag --seed 1 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant lag --seed 2 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant lag --seed 3 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant lag --seed 4 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant screen --seed 0 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant screen --seed 1 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant screen --seed 2 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant screen --seed 3 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant screen --seed 4 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant fbc --seed 0 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant fbc --seed 1 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant fbc --seed 2 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant fbc --seed 3 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant fbc --seed 4 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant gc1 --seed 0 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant gc1 --seed 1 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant gc1 --seed 2 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant gc1 --seed 3 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant gc1 --seed 4 --iters 1000 --out ../runs/main --table ../runs/main/sens_table_ieee34.pkl

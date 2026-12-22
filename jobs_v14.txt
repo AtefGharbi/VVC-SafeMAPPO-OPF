@@ -1,0 +1,9 @@
+python3 run_train.py --feeder ieee123 --variant full_pid --seed 0 --iters 1000 --out runs/ieee123
+python3 run_train.py --feeder ieee123 --variant full_pid --seed 1 --iters 1000 --out runs/ieee123
+python3 run_train.py --feeder ieee123 --variant full_pid --seed 2 --iters 1000 --out runs/ieee123
+python3 run_train.py --variant full_pid --seed 0 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant full_pid --seed 1 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant full_pid --seed 2 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant full_pid --seed 3 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant full_pid --seed 4 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_matched.py ieee123 runs/ieee123

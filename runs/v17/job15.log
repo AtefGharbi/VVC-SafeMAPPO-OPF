@@ -1,0 +1,11 @@
+limited_obs scen 30 day 303/303: VVR 0.0000 loss 0.439 taps 2 caps 1 curt 0.000  2849 ms/step (137 s)
+limited_obs scen 31 day 313/313: VVR 0.0000 loss 0.577 taps 0 caps 1 curt 0.000  1747 ms/step (84 s)
+limited_obs scen 32 day 323/323: VVR 0.0000 loss 0.706 taps 6 caps 1 curt 0.000  2898 ms/step (139 s)
+limited_obs scen 33 day 333/333: VVR 0.0000 loss 0.629 taps 2 caps 1 curt 0.000  4227 ms/step (203 s)
+limited_obs scen 34 day 343/343: VVR 0.0118 loss 1.711 taps 54 caps 0 curt 0.000  3499 ms/step (168 s)
+limited_obs scen 35 day 353/353: VVR 0.0091 loss 2.222 taps 36 caps 1 curt 0.000  3939 ms/step (189 s)
+limited_obs scen 36 day 363/363: VVR 0.0000 loss 1.713 taps 9 caps 0 curt 0.000  3530 ms/step (169 s)
+limited_obs scen 37 day  53/ -1: VVR 0.0258 loss 0.774 taps 13 caps 1 curt 0.000  2627 ms/step (126 s)
+limited_obs scen 38 day 183/ -2: VVR 0.0000 loss 0.508 taps 12 caps 1 curt 0.000  3615 ms/step (174 s)
+limited_obs scen 39 day 303/ -3: VVR 0.0043 loss 0.340 taps 2 caps 1 curt 0.000  3095 ms/step (149 s)
+DONE ieee34_hetload_opf_limited_obs_30_40 fallbacks 0

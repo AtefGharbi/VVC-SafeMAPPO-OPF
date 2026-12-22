@@ -1,0 +1,12 @@
+matched scen  0 day   3/  3: VVR 0.0125 loss 2.723 taps 26 caps 0 curt 0.000  4590 ms/step (220 s)
+matched scen  1 day  13/ 13: VVR 0.0104 loss 1.630 taps 21 caps 0 curt 0.000  4143 ms/step (199 s)
+matched scen  2 day  23/ 23: VVR 0.0000 loss 1.109 taps 6 caps 0 curt 0.000  3776 ms/step (181 s)
+matched scen  3 day  33/ 33: VVR 0.0036 loss 1.653 taps 9 caps 0 curt 0.000  2028 ms/step (97 s)
+matched scen  4 day  43/ 43: VVR 0.0136 loss 1.892 taps 10 caps 0 curt 0.000  2239 ms/step (108 s)
+matched scen  5 day  53/ 53: VVR 0.0023 loss 1.095 taps 5 caps 0 curt 0.000  1767 ms/step (85 s)
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+matched scen  6 day  63/ 63: VVR 0.0018 loss 1.304 taps 10 caps 0 curt 0.000  2307 ms/step (111 s)
+matched scen  7 day  73/ 73: VVR 0.0002 loss 0.660 taps 3 caps 1 curt 0.000  1645 ms/step (79 s)
+matched scen  8 day  83/ 83: VVR 0.0000 loss 0.450 taps 2 caps 2 curt 0.000  3472 ms/step (167 s)
+matched scen  9 day  93/ 93: VVR 0.0000 loss 0.347 taps 4 caps 2 curt 0.000  1973 ms/step (95 s)
+DONE ieee34_opf_matched_0_10 fallbacks 0

@@ -1,0 +1,13 @@
+python3 run_train.py --variant full --seed 100 --iters 3000 --out runs/long
+python3 run_baselines.py ieee123 test runs/ieee123
+python3 run_train.py --feeder ieee123 --variant full --seed 0 --iters 1000 --out runs/ieee123
+python3 run_train.py --feeder ieee123 --variant mappo --seed 0 --iters 1000 --out runs/ieee123
+python3 run_train.py --feeder ieee123 --variant full --seed 1 --iters 1000 --out runs/ieee123
+python3 run_train.py --feeder ieee123 --variant mappo --seed 1 --iters 1000 --out runs/ieee123
+python3 run_train.py --feeder ieee123 --variant full --seed 2 --iters 1000 --out runs/ieee123
+python3 run_train.py --feeder ieee123 --variant mappo --seed 2 --iters 1000 --out runs/ieee123
+python3 run_train.py --variant full_max --seed 0 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant full_max --seed 1 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant full_max --seed 2 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant full_max --seed 3 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl
+python3 run_train.py --variant full_max --seed 4 --iters 1000 --out runs/main --table runs/main/sens_table_ieee34.pkl

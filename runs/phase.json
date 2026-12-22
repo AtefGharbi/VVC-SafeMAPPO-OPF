@@ -1,0 +1,96 @@
+{
+ "No control": {
+  "per_phase_vvr": 0.07767210144927536,
+  "vvr_phase_a": 0.0751953125,
+  "vvr_phase_b": 0.05888671875,
+  "vvr_phase_c": 0.10197172619047619,
+  "phase_avg_vvr": 0.06721643518518519,
+  "n_nodes": 92,
+  "n_buses": 36,
+  "zone_share": {
+   "4.16-kV lateral (888-890)": 0.0957725947521866,
+   "between Reg1 and Reg2": 0.025510204081632654,
+   "downstream of Reg2": 0.497667638483965,
+   "upstream of Reg1": 0.38104956268221574
+  },
+  "under_share": 0.09307580174927113,
+  "zone_nodes": {
+   "4.16-kV lateral (888-890)": 6,
+   "between Reg1 and Reg2": 29,
+   "downstream of Reg2": 38,
+   "upstream of Reg1": 19
+  }
+ },
+ "Conventional VVC": {
+  "per_phase_vvr": 0.003996829710144928,
+  "vvr_phase_a": 0.0009765625,
+  "vvr_phase_b": 0.0056640625,
+  "vvr_phase_c": 0.005543154761904762,
+  "phase_avg_vvr": 0.0016203703703703703,
+  "n_nodes": 92,
+  "n_buses": 36,
+  "zone_share": {
+   "4.16-kV lateral (888-890)": 0.12464589235127478,
+   "between Reg1 and Reg2": 0.0,
+   "downstream of Reg2": 0.0113314447592068,
+   "upstream of Reg1": 0.8640226628895185
+  },
+  "under_share": 0.14447592067988668,
+  "zone_nodes": {
+   "4.16-kV lateral (888-890)": 6,
+   "between Reg1 and Reg2": 29,
+   "downstream of Reg2": 38,
+   "upstream of Reg1": 19
+  }
+ },
+ "Centralised OPF (oracle)": {
+  "per_phase_vvr": 4.528985507246377e-05,
+  "vvr_phase_a": 6.510416666666667e-05,
+  "vvr_phase_b": 0.0,
+  "vvr_phase_c": 7.440476190476191e-05,
+  "phase_avg_vvr": 0.0,
+  "n_nodes": 92,
+  "n_buses": 36,
+  "zone_share": {
+   "4.16-kV lateral (888-890)": 0.5,
+   "between Reg1 and Reg2": 0.0,
+   "downstream of Reg2": 0.5,
+   "upstream of Reg1": 0.0
+  },
+  "under_share": 0.5,
+  "zone_nodes": {
+   "4.16-kV lateral (888-890)": 6,
+   "between Reg1 and Reg2": 29,
+   "downstream of Reg2": 38,
+   "upstream of Reg1": 19
+  }
+ },
+ "full": {
+  "per_phase_vvr": 0.007186367753623188,
+  "vvr_phase_a": 0.008115234375,
+  "vvr_phase_b": 0.0051041666666666674,
+  "vvr_phase_c": 0.008504464285714285,
+  "phase_avg_vvr": 0.005180844907407407,
+  "under_share": 0.6814709813537188,
+  "zone_share": {
+   "4.16-kV lateral (888-890)": 0.6535906300116382,
+   "between Reg1 and Reg2": 0.03204112889160284,
+   "downstream of Reg2": 0.12480572136986172,
+   "upstream of Reg1": 0.18956251972689725
+  }
+ },
+ "mappo": {
+  "per_phase_vvr": 0.0063185009057971,
+  "vvr_phase_a": 0.007460937499999999,
+  "vvr_phase_b": 0.004964192708333333,
+  "vvr_phase_c": 0.0065606398809523805,
+  "phase_avg_vvr": 0.004736689814814815,
+  "under_share": 0.866741613971725,
+  "zone_share": {
+   "4.16-kV lateral (888-890)": 0.8602071224093051,
+   "between Reg1 and Reg2": 0.009121285299656267,
+   "downstream of Reg2": 0.08267899108976706,
+   "upstream of Reg1": 0.04799260120127169
+  }
+ }
+}

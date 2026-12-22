@@ -1,0 +1,11 @@
+perfect scen  0 day   3/  3: VVR 0.0000 loss 2.676 taps 5 caps 0 curt 0.000  6615 ms/step (318 s)
+perfect scen  1 day  13/ 13: VVR 0.0000 loss 1.529 taps 4 caps 0 curt 0.000  4565 ms/step (219 s)
+perfect scen  2 day  23/ 23: VVR 0.0000 loss 1.022 taps 4 caps 0 curt 0.000  2685 ms/step (129 s)
+perfect scen  3 day  33/ 33: VVR 0.0000 loss 1.635 taps 5 caps 0 curt 0.000  1571 ms/step (75 s)
+perfect scen  4 day  43/ 43: VVR 0.0000 loss 1.797 taps 3 caps 0 curt 0.000  3068 ms/step (147 s)
+perfect scen  5 day  53/ 53: VVR 0.0000 loss 0.958 taps 2 caps 1 curt 0.000  3420 ms/step (164 s)
+perfect scen  6 day  63/ 63: VVR 0.0000 loss 1.295 taps 3 caps 0 curt 0.000  2310 ms/step (111 s)
+perfect scen  7 day  73/ 73: VVR 0.0000 loss 0.658 taps 3 caps 1 curt 0.000  2436 ms/step (117 s)
+perfect scen  8 day  83/ 83: VVR 0.0000 loss 0.456 taps 2 caps 2 curt 0.000  3626 ms/step (174 s)
+perfect scen  9 day  93/ 93: VVR 0.0000 loss 0.357 taps 2 caps 2 curt 0.000  4402 ms/step (211 s)
+DONE ieee34_opf_perfect_0_10 fallbacks 0

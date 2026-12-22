@@ -1,0 +1,11 @@
+matched scen 10 day 103/103: VVR 0.0000 loss 0.372 taps 9 caps 2 curt 0.000  2623 ms/step (126 s)
+matched scen 11 day 113/113: VVR 0.0005 loss 0.356 taps 2 caps 2 curt 0.000  3413 ms/step (164 s)
+matched scen 12 day 123/123: VVR 0.0027 loss 0.691 taps 11 caps 1 curt 0.000  3605 ms/step (173 s)
+matched scen 13 day 133/133: VVR 0.0009 loss 0.516 taps 10 caps 2 curt 0.000  3355 ms/step (161 s)
+matched scen 14 day 143/143: VVR 0.0007 loss 0.473 taps 4 caps 2 curt 0.000  3210 ms/step (154 s)
+matched scen 15 day 153/153: VVR 0.0052 loss 1.236 taps 27 caps 1 curt 0.000  3958 ms/step (190 s)
+matched scen 16 day 163/163: VVR 0.0050 loss 1.303 taps 25 caps 1 curt 0.000  3480 ms/step (167 s)
+matched scen 17 day 173/173: VVR 0.0066 loss 1.752 taps 28 caps 0 curt 0.000  4039 ms/step (194 s)
+matched scen 18 day 183/183: VVR 0.0029 loss 0.823 taps 16 caps 1 curt 0.000  3259 ms/step (156 s)
+matched scen 19 day 193/193: VVR 0.0063 loss 1.173 taps 32 caps 0 curt 0.000  3776 ms/step (181 s)
+DONE ieee34_opf_matched_10_20 fallbacks 0

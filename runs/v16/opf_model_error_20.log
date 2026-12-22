@@ -1,0 +1,11 @@
+model_error scen 20 day 203/203: VVR 0.0215 loss 2.235 taps 41 caps 0 curt 0.000  4299 ms/step (206 s)
+model_error scen 21 day 213/213: VVR 0.0018 loss 0.628 taps 8 caps 1 curt 0.000  3279 ms/step (157 s)
+model_error scen 22 day 223/223: VVR 0.0032 loss 1.201 taps 29 caps 0 curt 0.000  4414 ms/step (212 s)
+model_error scen 23 day 233/233: VVR 0.0034 loss 1.111 taps 25 caps 1 curt 0.000  4167 ms/step (200 s)
+model_error scen 24 day 243/243: VVR 0.0084 loss 1.548 taps 34 caps 0 curt 0.000  5003 ms/step (240 s)
+model_error scen 25 day 253/253: VVR 0.0000 loss 0.384 taps 5 caps 1 curt 0.000  2599 ms/step (125 s)
+model_error scen 26 day 263/263: VVR 0.0000 loss 0.502 taps 3 caps 1 curt 0.000  3254 ms/step (156 s)
+model_error scen 27 day 273/273: VVR 0.0000 loss 0.422 taps 1 caps 1 curt 0.000  4000 ms/step (192 s)
+model_error scen 28 day 283/283: VVR 0.0007 loss 0.703 taps 9 caps 2 curt 0.000  3779 ms/step (181 s)
+model_error scen 29 day 293/293: VVR 0.0000 loss 0.463 taps 2 caps 1 curt 0.000  2599 ms/step (125 s)
+DONE ieee34_opf_model_error_20_30 fallbacks 0

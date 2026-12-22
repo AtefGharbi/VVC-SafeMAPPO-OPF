@@ -1,0 +1,11 @@
+comm_outage scen 30 day 303/303: VVR 0.0000 loss 0.465 taps 0 caps 1 curt 0.000  2312 ms/step (93 s)
+comm_outage scen 31 day 313/313: VVR 0.0000 loss 0.613 taps 0 caps 1 curt 0.000  2112 ms/step (85 s)
+comm_outage scen 32 day 323/323: VVR 0.0002 loss 0.798 taps 0 caps 1 curt 0.000  1589 ms/step (64 s)
+comm_outage scen 33 day 333/333: VVR 0.0025 loss 0.740 taps 0 caps 1 curt 0.000  1725 ms/step (69 s)
+comm_outage scen 34 day 343/343: VVR 0.0204 loss 1.873 taps 30 caps 0 curt 0.000  3439 ms/step (138 s)
+comm_outage scen 35 day 353/353: VVR 0.0104 loss 2.365 taps 29 caps 1 curt 0.000  4368 ms/step (175 s)
+comm_outage scen 36 day 363/363: VVR 0.0027 loss 1.792 taps 10 caps 0 curt 0.000  4155 ms/step (166 s)
+comm_outage scen 37 day  53/ -1: VVR 0.0790 loss 0.843 taps 8 caps 2 curt 0.000  1918 ms/step (77 s)
+comm_outage scen 38 day 183/ -2: VVR 0.0059 loss 0.555 taps 7 caps 2 curt 0.000  2802 ms/step (112 s)
+comm_outage scen 39 day 303/ -3: VVR 0.0054 loss 0.359 taps 1 caps 1 curt 0.000  4752 ms/step (190 s)
+DONE ieee34_opf_comm_outage_30_40 fallbacks 0

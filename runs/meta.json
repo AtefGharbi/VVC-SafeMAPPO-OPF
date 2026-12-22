@@ -1,0 +1,16 @@
+{
+ "tst_commit": "3b208397160213cae4a9e2d0a7d1aa3528ce26e1",
+ "commit": "41a3649",
+ "nr_max": "3.2e-06",
+ "nr_reg_recv": "9.1e-07",
+ "nr_reg_send": "2.2e-04",
+ "nr_table": "| Operating point | max \\|V_DistFlow \u2212 V_NR\\| (p.u.) | Iterations (DistFlow / NR) |\n|---|---|---|\n| Light load (30%) | 2.4e-08 | 3 / 3 |\n| Nominal load (100%) | 9.3e-07 | 3 / 3 |\n| Heavy load (150%) | 3.2e-06 | 4 / 4 |\n| High PV (100% load, full PV) | 3.8e-07 | 3 / 3 |\n| Capacitors switched on | 8.4e-07 | 3 / 3 |\n| BESS discharging | 7.0e-07 | 3 / 3 |\n| BESS charging | 1.4e-06 | 3 / 3 |\n| Regulator tap +8 (sending-end NR model) | 2.2e-04 | 3 / 4 |\n| Regulator tap +8 (receiving-end NR model) | 9.1e-07 | 3 / 4 |",
+ "py": "3.13.16",
+ "torch": "2.14.1",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "odd": "0.9.4",
+ "dsscapi": "0.14.5",
+ "n_params": "55,505",
+ "pages": "15"
+}

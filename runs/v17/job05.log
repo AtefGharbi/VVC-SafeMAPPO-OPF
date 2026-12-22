@@ -1,0 +1,12 @@
+comm_outage scen  0 day   3/  3: VVR 0.0584 loss 2.695 taps 26 caps 2 curt 0.000  3171 ms/step (127 s)
+comm_outage scen  1 day  13/ 13: VVR 0.0365 loss 1.727 taps 24 caps 1 curt 0.000  2134 ms/step (85 s)
+comm_outage scen  2 day  23/ 23: VVR 0.0000 loss 1.096 taps 6 caps 0 curt 0.000  2316 ms/step (93 s)
+comm_outage scen  3 day  33/ 33: VVR 0.0084 loss 1.700 taps 11 caps 0 curt 0.000  1807 ms/step (72 s)
+comm_outage scen  4 day  43/ 43: VVR 0.0127 loss 1.888 taps 7 caps 0 curt 0.000  2138 ms/step (86 s)
+comm_outage scen  5 day  53/ 53: VVR 0.0111 loss 1.079 taps 5 caps 1 curt 0.000  1734 ms/step (69 s)
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+comm_outage scen  6 day  63/ 63: VVR 0.0048 loss 1.358 taps 10 caps 0 curt 0.000  2559 ms/step (102 s)
+comm_outage scen  7 day  73/ 73: VVR 0.0016 loss 0.674 taps 2 caps 1 curt 0.000  1728 ms/step (69 s)
+comm_outage scen  8 day  83/ 83: VVR 0.0000 loss 0.473 taps 2 caps 2 curt 0.000  3503 ms/step (140 s)
+comm_outage scen  9 day  93/ 93: VVR 0.0007 loss 0.387 taps 3 caps 2 curt 0.000  2616 ms/step (105 s)
+DONE ieee34_opf_comm_outage_0_10 fallbacks 0

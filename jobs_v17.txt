@@ -1,0 +1,17 @@
+python3 run_het_baselines.py
+PLANT=ieee34_hetload python3 run_opf.py matched runs/v17 0 10
+PLANT=ieee34_hetload python3 run_opf.py limited_obs runs/v17 0 10
+python3 run_opf.py comm_iid runs/v17 0 10
+python3 run_opf.py comm_outage runs/v17 0 10
+PLANT=ieee34_hetload python3 run_opf.py matched runs/v17 10 20
+PLANT=ieee34_hetload python3 run_opf.py limited_obs runs/v17 10 20
+python3 run_opf.py comm_iid runs/v17 10 20
+python3 run_opf.py comm_outage runs/v17 10 20
+PLANT=ieee34_hetload python3 run_opf.py matched runs/v17 20 30
+PLANT=ieee34_hetload python3 run_opf.py limited_obs runs/v17 20 30
+python3 run_opf.py comm_iid runs/v17 20 30
+python3 run_opf.py comm_outage runs/v17 20 30
+PLANT=ieee34_hetload python3 run_opf.py matched runs/v17 30 40
+PLANT=ieee34_hetload python3 run_opf.py limited_obs runs/v17 30 40
+python3 run_opf.py comm_iid runs/v17 30 40
+python3 run_opf.py comm_outage runs/v17 30 40

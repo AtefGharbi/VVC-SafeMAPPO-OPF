@@ -1,0 +1,11 @@
+matched scen 30 day 303/303: VVR 0.0000 loss 0.431 taps 1 caps 1 curt 0.000  3895 ms/step (187 s)
+matched scen 31 day 313/313: VVR 0.0000 loss 0.596 taps 1 caps 1 curt 0.000  2422 ms/step (116 s)
+matched scen 32 day 323/323: VVR 0.0000 loss 0.742 taps 4 caps 0 curt 0.000  2363 ms/step (113 s)
+matched scen 33 day 333/333: VVR 0.0000 loss 0.615 taps 3 caps 1 curt 0.000  3627 ms/step (174 s)
+matched scen 34 day 343/343: VVR 0.0009 loss 1.668 taps 11 caps 0 curt 0.000  1392 ms/step (67 s)
+matched scen 35 day 353/353: VVR 0.0097 loss 2.202 taps 17 caps 0 curt 0.000  3853 ms/step (185 s)
+matched scen 36 day 363/363: VVR 0.0002 loss 1.697 taps 3 caps 0 curt 0.000  1442 ms/step (69 s)
+matched scen 37 day  53/ -1: VVR 0.0265 loss 0.759 taps 8 caps 1 curt 0.000  1946 ms/step (93 s)
+matched scen 38 day 183/ -2: VVR 0.0000 loss 0.461 taps 8 caps 1 curt 0.000  3013 ms/step (145 s)
+matched scen 39 day 303/ -3: VVR 0.0204 loss 0.331 taps 2 caps 1 curt 0.000  4908 ms/step (236 s)
+DONE ieee34_hetload_opf_matched_30_40 fallbacks 0
